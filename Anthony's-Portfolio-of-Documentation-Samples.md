@@ -5,3 +5,5 @@
 | col1 | col2 | col3 |
 ---| --- | --- 
 | col1 text | col2 text | col3 text |
+
+![test image](https://github.com/alongjas/user-assistance-tons/blob/main/Test%20Image.PNG)
